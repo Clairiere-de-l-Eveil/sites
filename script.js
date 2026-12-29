@@ -1,0 +1,10 @@
+const menu=document.querySelector('.menu-button');
+const nav=document.querySelector('#navigation');
+const closeMenu=()=>{nav.classList.remove('open'); menu.setAttribute('aria-expanded','false')};
+menu.addEventListener('click',()=>{const open=menu.getAttribute('aria-expanded')==='true'; if(open)closeMenu();else{nav.classList.add('open');menu.setAttribute('aria-expanded','true')}});
+nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',closeMenu));
+document.addEventListener('keydown',e=>{if(e.key==='Escape')closeMenu()});
+const gallery=document.querySelector('#gallery-dialog');
+document.querySelector('[data-gallery]').addEventListener('click',e=>{if(typeof gallery.showModal==='function'){e.preventDefault();gallery.showModal()}});
+gallery.querySelector('.dialog-close').addEventListener('click',()=>gallery.close());
+gallery.addEventListener('click',e=>{if(e.target===gallery)gallery.close()});

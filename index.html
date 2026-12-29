@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#263b2b">
+<meta name="description" content="Boutique de La Clairière de l’Éveil : explorez les bijoux, pierres et créations décoratives, composez votre panier et demandez les tarifs sur Facebook.">
+<title>La Clairière de l’Éveil — Boutique de créations</title>
+<link rel="icon" type="image/jpeg" href="assets/logo.jpg">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Aller au contenu</a>
+<header class="header">
+  <div class="header-inner max">
+    <a class="brand" href="#accueil" aria-label="La Clairière de l’Éveil, accueil">
+      <img src="assets/logo.jpg" alt="" width="58" height="58">
+      <span>La Clairière <em>de l’Éveil</em></span>
+    </a>
+    <button class="menu-button" aria-expanded="false" aria-controls="navigation" type="button">Menu <span aria-hidden="true">☰</span></button>
+    <nav id="navigation" aria-label="Navigation principale">
+      <a href="#accueil">Accueil</a>
+      <a href="#boutique">Boutique</a>
+      <a href="#creations">Notre univers</a>
+      <a href="#actualites">Actualités</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <button class="button cart-trigger" type="button" aria-label="Ouvrir mon panier, 0 article"><span class="bag-icon" aria-hidden="true"></span><span class="cart-label">Panier</span><span class="cart-count" aria-hidden="true">0</span></button>
+  </div>
+</header>
+<main id="main">
+  <section class="hero" id="accueil">
+    <div class="hero-copy">
+      <div class="hero-copy-inner">
+        <p class="eyebrow"><span class="rule"></span> Bijoux, pierres & créations</p>
+        <h1>Un peu de <em>magie</em><br> au quotidien.</h1>
+        <p>Entrez dans l’univers de La Clairière de l’Éveil, entre les couleurs des pierres, les symboles de la nature et les inspirations de la lune.</p>
+        <div class="hero-actions">
+          <a class="button button-gold" href="#boutique">Découvrir la boutique</a>
+          <a class="button button-hero-outline" href="https://www.facebook.com/share/1FdBvDcDiu/?mibextid=wwXIfr" target="_blank" rel="noopener noreferrer">Suivre sur Facebook</a>
+        </div>
+      </div>
+    </div>
+    <figure class="hero-image">
+      <img src="assets/ambiance.png" alt="Mise en scène de bracelets en pierres, cristaux et lune décorative dans une clairière ensoleillée" width="1536" height="1024" fetchpriority="high">
+      <figcaption>Visuel d’ambiance illustratif</figcaption>
+    </figure>
+  </section>
+  <div class="motif" aria-hidden="true"><span></span><i>✧</i><span></span></div>
+  <section class="shop max section" id="boutique">
+    <div class="shop-heading">
+      <div class="section-heading">
+        <p class="eyebrow"><span class="rule"></span> La boutique</p>
+        <h2>Petits trésors, <em>grandes inspirations.</em></h2>
+        <p>Choisissez vos coups de cœur parmi les modèles présentés sur Facebook et composez votre demande de commande.</p>
+      </div>
+      <aside class="shop-note"><strong>Tarifs sur demande</strong><span>Les prix, les modèles disponibles et les modalités de livraison sont confirmés sur Facebook avant toute commande.</span></aside>
+    </div>
+    <div class="shop-controls">
+      <div class="category-buttons" role="group" aria-label="Filtrer les catégories">
+        <button type="button" data-category="all" aria-pressed="true">Tout voir</button>
+        <button type="button" data-category="bracelets" aria-pressed="false">Bracelets</button>
+        <button type="button" data-category="bijoux" aria-pressed="false">Bijoux</button>
+        <button type="button" data-category="deco" aria-pressed="false">Décoration</button>
+        <button type="button" data-category="accessoires" aria-pressed="false">Accessoires</button>
+      </div>
+      <label class="shop-search"><span class="sr-only">Rechercher une création</span><span class="search-icon" aria-hidden="true"></span><input id="shop-search" type="search" placeholder="Rechercher une création" autocomplete="off"></label>
+    </div>
+    <div class="shop-meta"><p id="catalog-count" aria-live="polite"></p><button id="clear-filters" type="button" class="text-button" hidden>Effacer les filtres</button></div>
+    <div class="product-grid" id="product-grid"></div>
+    <div id="empty-results" class="empty-results" hidden><h3>Aucune création trouvée</h3><p>Essayez un autre mot-clé ou une autre catégorie.</p><button id="show-all" type="button" class="button button-outline">Voir toutes les créations</button></div>
+    <noscript><p>Activez JavaScript pour composer votre panier, ou consultez les créations sur <a href="https://www.facebook.com/share/1FdBvDcDiu/?mibextid=wwXIfr">Facebook</a>.</p></noscript>
+    <p class="catalog-caption">Photographies issues du profil Facebook · Les intitulés décrivent les modèles visibles, sans confirmation de stock.</p>
+    <div class="order-guide">
+      <div><span class="guide-icon" aria-hidden="true">♡</span><div><h3>Choisissez vos créations</h3><p>Ajoutez vos coups de cœur au panier.</p></div></div>
+      <div><span class="guide-icon" aria-hidden="true">✎</span><div><h3>Préparez votre message</h3><p>Précisez les quantités et vos souhaits.</p></div></div>
+      <div><span class="guide-icon" aria-hidden="true">f</span><div><h3>Échangeons sur Facebook</h3><p>Obtenez les tarifs et confirmez ensemble.</p></div></div>
+    </div>
+  </section>
+  <section class="creations max section" id="creations">
+    <div class="section-heading">
+      <p class="eyebrow"><span class="rule"></span> Notre univers</p>
+      <h2>Des détails qui font <em>la différence.</em></h2>
+      <p>Un aperçu des bijoux et objets présentés sur la page Facebook de La Clairière de l’Éveil.</p>
+    </div>
+    <div class="creation-grid">
+      <figure class="gallery-cover">
+        <a href="assets/facebook-cover.jpg" class="photo-link" data-gallery="true" aria-label="Agrandir la photo des créations"><img src="assets/facebook-cover.jpg" width="940" height="788" alt="Mosaïque de bijoux, bracelets, boucles d’oreilles, suspensions et porte-clés de La Clairière de l’Éveil" loading="lazy"></a>
+        <figcaption>Photographies du profil Facebook</figcaption>
+      </figure>
+      <div class="creation-text">
+        <article class="feature">
+          <span class="symbol" aria-hidden="true">◇</span>
+          <div><h3>Bijoux & pierres</h3><p>Bracelets colorés, colliers, pendentifs et boucles d’oreilles aux nuances minérales.</p></div>
+        </article>
+        <article class="feature">
+          <span class="symbol moon" aria-hidden="true">☾</span>
+          <div><h3>Suspensions & décorations</h3><p>Des lunes, attrape-rêves et objets décoratifs pour apporter une touche poétique à votre intérieur.</p></div>
+        </article>
+        <article class="feature">
+          <span class="symbol" aria-hidden="true">✧</span>
+          <div><h3>Accessoires & symboles</h3><p>Petits objets, porte-clés et motifs inspirés de la nature et de l’univers céleste.</p></div>
+        </article>
+        <a class="button button-green" href="https://www.facebook.com/share/1FdBvDcDiu/?mibextid=wwXIfr" target="_blank" rel="noopener noreferrer">Voir les créations sur Facebook</a>
+        <p class="fineprint">Pour connaître les modèles disponibles et leurs tarifs, contactez La Clairière de l’Éveil sur Facebook.</p>
+      </div>
+    </div>
+  </section>
+  <section class="news section" id="actualites">
+    <div class="max">
+      <div class="section-heading news-heading">
+        <div><p class="eyebrow"><span class="rule"></span> Au fil des publications</p>
+          <h2>La vie de <em>la Clairière.</em></h2></div>
+        <p>Retrouvez les nouveautés, les inspirations et les rendez-vous partagés sur Facebook.</p>
+      </div>
+      <div class="news-grid">
+        <article class="news-card">
+          <img src="assets/creation.jpg" width="160" height="160" alt="Décoration de style attrape-rêves publiée sur Facebook" loading="lazy">
+          <div><h3>Créations & nouveautés</h3><p>Découvrez les dernières pièces présentées sur le profil.</p><a href="https://www.facebook.com/share/1FdBvDcDiu/?mibextid=wwXIfr" target="_blank" rel="noopener noreferrer">Voir les publications</a></div>
+        </article>
+        <article class="news-card">
+          <img src="assets/lune.jpg" width="160" height="160" alt="Publication illustrée sur la nouvelle lune en Sagittaire" loading="lazy">
+          <div><h3>Inspirations lunaires</h3><p>Explorez les publications autour de la lune et de ses cycles.</p><a href="https://www.facebook.com/share/1FdBvDcDiu/?mibextid=wwXIfr" target="_blank" rel="noopener noreferrer">Découvrir sur Facebook</a></div>
+        </article>
+        <article class="news-card">
+          <img src="assets/marche.jpg" width="160" height="160" alt="Affiche de marché de Noël partagée sur Facebook" loading="lazy">
+          <div><h3>Marchés & rencontres</h3><p>Suivez les annonces pour connaître les prochains rendez-vous.</p><a href="https://www.facebook.com/share/1FdBvDcDiu/?mibextid=wwXIfr" target="_blank" rel="noopener noreferrer">Voir les annonces</a></div>
+        </article>
+      </div>
+    </div>
+  </section>
+  <section class="contact max section" id="contact">
+    <div class="contact-inner">
+      <div class="contact-image"><img src="assets/logo.jpg" width="200" height="200" alt="Logo de La Clairière de l’Éveil, représentant une clairière lumineuse"></div>
+      <div><p class="eyebrow"><span class="rule"></span> Restons en lien</p><h2>Une envie, une question ?</h2><p>Pour découvrir une création, vous renseigner sur sa disponibilité ou suivre les prochains rendez-vous, retrouvez La Clairière de l’Éveil sur Facebook.</p><a class="button button-gold" href="https://www.facebook.com/share/1FdBvDcDiu/?mibextid=wwXIfr" target="_blank" rel="noopener noreferrer"><span class="fb-icon" aria-hidden="true">f</span> Contacter sur Facebook</a></div>
+    </div>
+  </section>
+</main>
+<footer class="footer">
+  <div class="max footer-inner"><a class="brand footer-brand" href="#accueil"><img src="assets/logo.jpg" width="44" height="44" alt=""><span>La Clairière <em>de l’Éveil</em></span></a><p>Boutique · Photos issues du profil Facebook public.<br>Image d’accueil illustrative.</p><a href="https://www.facebook.com/share/1FdBvDcDiu/?mibextid=wwXIfr" target="_blank" rel="noopener noreferrer">Facebook</a></div>
+</footer>
+<dialog id="gallery-dialog" aria-label="Photographie des créations">
+  <div class="dialog-top"><span>Les créations de La Clairière de l’Éveil</span><button aria-label="Fermer la photographie" type="button" class="dialog-close">×</button></div>
+  <img src="assets/facebook-cover.jpg" alt="Mosaïque de photos des créations" width="940" height="788">
+</dialog>
+<dialog id="cart-dialog" class="cart-dialog" aria-labelledby="cart-title">
+  <div class="cart-header">
+    <div><p class="eyebrow">Votre sélection</p><h2 id="cart-title">Mon panier <span id="cart-title-count"></span></h2></div>
+    <button class="cart-close" type="button" aria-label="Fermer le panier">×</button>
+  </div>
+  <div class="cart-body">
+    <div id="cart-empty" class="cart-empty">
+      <span class="empty-heart" aria-hidden="true">♡</span>
+      <h3>Votre panier est vide</h3><p>Découvrez les créations et ajoutez celles qui vous plaisent.</p>
+      <button class="button button-green" id="browse-products" type="button">Découvrir la boutique</button>
+    </div>
+    <div id="cart-content" hidden>
+      <ul id="cart-items" aria-label="Créations sélectionnées"></ul>
+      <div class="cart-summary"><div><strong id="cart-summary-count"></strong><span id="cart-total">Tarifs sur demande</span></div><p>Le prix total, la disponibilité et la livraison seront confirmés avec vous sur Facebook.</p></div>
+      <button type="button" class="button button-green" id="prepare-order">Préparer ma demande</button>
+      <section id="order-panel" hidden aria-labelledby="order-title">
+        <h3 id="order-title">Votre demande de commande</h3>
+        <label for="order-note">Une précision ? <span>(facultatif)</span></label>
+        <textarea id="order-note" rows="3" maxlength="500" placeholder="Taille souhaitée, couleur, personnalisation, question…"></textarea>
+        <label for="order-message">Message à envoyer</label>
+        <textarea id="order-message" rows="7" readonly spellcheck="false"></textarea>
+        <button type="button" class="button button-outline" id="copy-order">Copier mon message</button>
+        <p class="copy-feedback" id="copy-feedback" role="status"></p>
+        <a class="button button-green" id="facebook-order" href="https://www.facebook.com/share/1FdBvDcDiu/?mibextid=wwXIfr" target="_blank" rel="noopener noreferrer"><span class="fb-icon" aria-hidden="true">f</span> Ouvrir Facebook</a>
+        <p class="order-explain">Collez le message dans une conversation avec La Clairière de l’Éveil. Votre demande n’est ni envoyée ni payée automatiquement.</p>
+      </section>
+    </div>
+  </div>
+</dialog>
+<div id="shop-toast" class="shop-toast" role="status" hidden></div>
+<script src="catalogue.js"></script>
+<script src="script.js"></script>
+<script src="shop.js"></script>
+</body>
+</html>
