@@ -112,10 +112,10 @@
     try {
       if(!navigator.clipboard?.writeText)throw new Error('Clipboard unavailable');
       await navigator.clipboard.writeText(msg);
-      feedback.textContent='Message copié ! Ouvrez Facebook puis collez-le dans votre conversation.';
+      feedback.textContent='Message copié ! Ouvrez Facebook ou Instagram, puis collez-le dans votre conversation.';
     } catch {
       area.focus();area.select();area.setSelectionRange(0,area.value.length);
-      feedback.textContent='Le message est sélectionné. Copiez-le, puis ouvrez Facebook pour le coller.';
+      feedback.textContent='Le message est sélectionné. Copiez-le, puis ouvrez Facebook ou Instagram pour le coller.';
     }
   });
   renderProducts();renderCart();
