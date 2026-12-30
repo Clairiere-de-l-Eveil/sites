@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#263b2b">
-<meta name="description" content="Boutique de La Clairière de l’Éveil : explorez les bijoux, pierres et créations décoratives, composez votre panier et demandez les tarifs sur Facebook.">
+<meta name="description" content="Boutique de La Clairière de l’Éveil : explorez les bijoux, pierres et créations décoratives, composez votre panier et demandez les tarifs sur Facebook ou Instagram.">
 <title>La Clairière de l’Éveil — Boutique de créations</title>
 <link rel="icon" type="image/jpeg" href="assets/logo.jpg">
 <link rel="stylesheet" href="styles.css">
@@ -54,7 +54,7 @@
         <h2>Petits trésors, <em>grandes inspirations.</em></h2>
         <p>Choisissez vos coups de cœur parmi les modèles présentés sur Facebook et composez votre demande de commande.</p>
       </div>
-      <aside class="shop-note"><strong>Tarifs sur demande</strong><span>Les prix, les modèles disponibles et les modalités de livraison sont confirmés sur Facebook avant toute commande.</span></aside>
+      <aside class="shop-note"><strong>Tarifs sur demande</strong><span>Les prix, les modèles disponibles et les modalités de livraison sont confirmés sur Facebook ou Instagram avant toute commande.</span></aside>
     </div>
     <div class="shop-controls">
       <div class="category-buttons" role="group" aria-label="Filtrer les catégories">
@@ -74,7 +74,7 @@
     <div class="order-guide">
       <div><span class="guide-icon" aria-hidden="true">♡</span><div><h3>Choisissez vos créations</h3><p>Ajoutez vos coups de cœur au panier.</p></div></div>
       <div><span class="guide-icon" aria-hidden="true">✎</span><div><h3>Préparez votre message</h3><p>Précisez les quantités et vos souhaits.</p></div></div>
-      <div><span class="guide-icon" aria-hidden="true">f</span><div><h3>Échangeons sur Facebook</h3><p>Obtenez les tarifs et confirmez ensemble.</p></div></div>
+      <div><span class="guide-icon" aria-hidden="true">✉</span><div><h3>Échangeons sur Facebook ou Instagram</h3><p>Obtenez les tarifs et confirmez ensemble.</p></div></div>
     </div>
   </section>
   <section class="creations max section" id="creations">
@@ -102,7 +102,7 @@
           <div><h3>Accessoires & symboles</h3><p>Petits objets, porte-clés et motifs inspirés de la nature et de l’univers céleste.</p></div>
         </article>
         <a class="button button-green" href="https://www.facebook.com/share/1FdBvDcDiu/?mibextid=wwXIfr" target="_blank" rel="noopener noreferrer">Voir les créations sur Facebook</a>
-        <p class="fineprint">Pour connaître les modèles disponibles et leurs tarifs, contactez La Clairière de l’Éveil sur Facebook.</p>
+        <p class="fineprint">Pour connaître les modèles disponibles et leurs tarifs, contactez La Clairière de l’Éveil sur Facebook ou Instagram.</p>
       </div>
     </div>
   </section>
@@ -156,7 +156,7 @@
     </div>
     <div id="cart-content" hidden>
       <ul id="cart-items" aria-label="Créations sélectionnées"></ul>
-      <div class="cart-summary"><div><strong id="cart-summary-count"></strong><span id="cart-total">Tarifs sur demande</span></div><p>Le prix total, la disponibilité et la livraison seront confirmés avec vous sur Facebook.</p></div>
+      <div class="cart-summary"><div><strong id="cart-summary-count"></strong><span id="cart-total">Tarifs sur demande</span></div><p>Le prix total, la disponibilité et la livraison seront confirmés avec vous sur Facebook ou Instagram.</p></div>
       <button type="button" class="button button-green" id="prepare-order">Préparer ma demande</button>
       <section id="order-panel" hidden aria-labelledby="order-title">
         <h3 id="order-title">Votre demande de commande</h3>
@@ -166,8 +166,12 @@
         <textarea id="order-message" rows="7" readonly spellcheck="false"></textarea>
         <button type="button" class="button button-outline" id="copy-order">Copier mon message</button>
         <p class="copy-feedback" id="copy-feedback" role="status"></p>
-        <a class="button button-green" id="facebook-order" href="https://www.facebook.com/share/1FdBvDcDiu/?mibextid=wwXIfr" target="_blank" rel="noopener noreferrer"><span class="fb-icon" aria-hidden="true">f</span> Ouvrir Facebook</a>
-        <p class="order-explain">Collez le message dans une conversation avec La Clairière de l’Éveil. Votre demande n’est ni envoyée ni payée automatiquement.</p>
+        <div class="order-channels">
+          <a class="button button-green" id="facebook-order" href="https://www.facebook.com/share/1FdBvDcDiu/?mibextid=wwXIfr" target="_blank" rel="noopener noreferrer"><span class="fb-icon" aria-hidden="true">f</span> Ouvrir Facebook</a>
+          <a class="button button-green" id="instagram-order" href="https://ig.me/m/la_clairiere_de_leveil" target="_blank" rel="noopener noreferrer"><span class="ig-icon" aria-hidden="true"></span> Ouvrir Instagram</a>
+        </div>
+        <p class="order-explain">Collez le message dans une conversation Facebook ou Instagram avec La Clairière de l’Éveil. Votre demande n’est ni envoyée ni payée automatiquement.</p>
+        <p class="order-explain">Instagram ne s’ouvre pas ? <a href="https://www.instagram.com/la_clairiere_de_leveil/" target="_blank" rel="noopener noreferrer">Accéder au profil Instagram</a>.</p>
       </section>
     </div>
   </div>
